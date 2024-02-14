@@ -9,7 +9,7 @@ sequenceDiagram
     participant F as Redis
 
     %% 로그인
-    rect rgb(217, 184, 0)
+    rect rgb(240, 240, 240)
     A-->F: 
     note left of A: 로그인, 토큰 발급
     A->>B: 로그인 요청
@@ -19,7 +19,7 @@ sequenceDiagram
     end
 
     %% 인증 요청
-    rect rgb(75, 50, 100)
+    rect rgb(240, 240, 240)
     A-->F: 
     note left of A: 인증 요청
     A->>C: 인증 토큰 전송
@@ -33,7 +33,7 @@ sequenceDiagram
     end
 
     %% 친구 신청 요청
-    rect rgb(100, 50, 100)
+    rect rgb(240, 240, 240)
     A-->F: 
     note left of A: 친구 신청 요청
     A->>C: 친구 신청 요청<br>나의 user_name과 친구로 요청할 유저의 user_name 전달
@@ -61,7 +61,7 @@ sequenceDiagram
     end
 
     %% 친구 신청 목록 조회
-    rect rgb(125, 50, 100)
+    rect rgb(240, 240, 240)
     A-->F: 
     note left of A: 친구 신청 목록 <br>조회
     A->>C: 친구 신청 목록 조회 요청<br>나의 user_name 전달
@@ -70,7 +70,7 @@ sequenceDiagram
     end
 
     %% 친구 목록 조회
-    rect rgb(125, 10, 100)
+    rect rgb(240, 240, 240)
     A-->F: 
     note left of A: 친구 목록 조회
     A->>C: 친구 목록 조회 요청<br>나의 user_name 전달
@@ -79,7 +79,7 @@ sequenceDiagram
     end
 
     %% 친구 신청 수락 요청
-    rect rgb(150, 50, 100)
+    rect rgb(240, 240, 240)
     A-->F: 
     note left of A: 친구 신청 수락 <br>요청
     A->>C: 친구 신청 수락 요청<br>해당 신청의 from_user_name과 to_user_name 전달
@@ -98,7 +98,7 @@ sequenceDiagram
     end
 
     %% 친구 신청 거절 요청
-    rect rgb(150, 75, 100)
+    rect rgb(240, 240, 240)
     A-->F: 
     note left of A: 친구 신청 거절 <br>요청
     A->>C: 친구 신청 거절 요청<br>해당 신청의 from_user_name과 to_user_name 전달
@@ -107,7 +107,7 @@ sequenceDiagram
     end
 
     %% 친구 삭제 요청
-    rect rgb(150, 100, 100)
+    rect rgb(240, 240, 240)
     A-->F: 
     note left of A: 친구 삭제 요청
     A->>C: 친구 삭제 요청<br> 나의 user_name과 삭제할 친구의 user_name 전달
@@ -121,7 +121,7 @@ sequenceDiagram
     end
 
     %% 게임 결과
-    rect rgb(150, 125, 100)
+    rect rgb(240, 240, 240)
     A-->F: 
     note left of A: 게임 결과
     A->>C: 인게임 종료 <br>POST {/GameResult}
@@ -134,7 +134,7 @@ sequenceDiagram
     end
 
     %% 전체 랭킹 조회
-    rect rgb(150, 150, 100)
+    rect rgb(240, 240, 240)
     A-->F: 
     note left of A: 전체 랭킹 조회
     A->>C: 전체 랭킹 조회<br>POST 요청: 조회하는 page_index 전달
@@ -144,7 +144,7 @@ sequenceDiagram
     end
 
     %% 내 랭킹 조회
-    rect rgb(150, 175, 100)
+    rect rgb(240, 240, 240)
     A-->F: 
     note left of A: 내 랭킹 조회
     A->>C: 내 랭킹 조회<br>GET 요청
@@ -154,7 +154,7 @@ sequenceDiagram
     end
 
     %% 최고 점수 업데이트
-    rect rgb(150, 200, 100)
+    rect rgb(240, 240, 240)
     A-->F: 
     note left of A: 최고 점수<br>업데이트
     A->>C: 게임 종료<br>POST 요청
@@ -163,7 +163,7 @@ sequenceDiagram
     end
 
     %% 출석부
-    rect rgb(17, 200, 100)
+    rect rgb(240, 240, 240)
     A-->F: 
     note left of A: 출석부
     A->>C: 로그인 시 로비 입장하며 1회 출석 요청<br>GET 요청
