@@ -38,13 +38,13 @@ erDiagram
         int max_score
         bit(8) acquired_cookie_id
     }
-    FREIND_REQUEST {
-        bigint request_id
+    FREIND_RELATIONSHIP {
+        bigint relationship_id
         varchar(27) from_user_name
         varchar(27) to_user_name
     }
-    FREIND_RELATIONSHIP {
-        bigint relationship_id
+    FREIND_REQUEST {
+        bigint request_id
         varchar(27) from_user_name
         varchar(27) to_user_name
     }
