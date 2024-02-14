@@ -1,4 +1,5 @@
 각 요청에 따른 Sequence Flow 입니다.   
+(수정중)
 ```mermaid
 sequenceDiagram
     actor A as client
