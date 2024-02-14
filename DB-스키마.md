@@ -16,8 +16,8 @@ CREATE TABLE ACCOUNT
 # GameDB
   
 ## USER_INFO 테이블
-```sql
 게임에서 생성된 계정 정보들을 가지고 있는 테이블
+```sql
 CREATE TABLE USER_INFO 
 (
     `info_id`              BIGINT              AUTO_INCREMENT PRIMARY KEY,
@@ -31,8 +31,8 @@ CREATE TABLE USER_INFO
 ```
 
 ## FRIEND_RELATIONSHIP 테이블
-```sql
 친구 관계 테이블
+```sql
 CREATE TABLE FRIEND_RELATIONSHIP 
 (
     `relationship_id`      BIGINT              AUTO_INCREMENT PRIMARY KEY,
@@ -42,8 +42,8 @@ CREATE TABLE FRIEND_RELATIONSHIP
 ```
 
 ## FRIEND_REQUEST 테이블
-```sql
 친구 요청 테이블
+```sql
 CREATE TABLE FRIEND_RELATIONSHIP 
 (
     `request_id`           BIGINT              AUTO_INCREMENT PRIMARY KEY,
