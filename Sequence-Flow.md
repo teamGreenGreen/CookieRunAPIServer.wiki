@@ -174,8 +174,6 @@ sequenceDiagram
     end
 ```
 
-
-
 <details>
 <summary>전체 Sequenc Flow</summary>
 <div markdown="1">
