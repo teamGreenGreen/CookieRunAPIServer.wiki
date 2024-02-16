@@ -1,5 +1,20 @@
 Redis Key 컨벤션입니다.   
 
+### 유저 정보 테이블 ( Redis )
+<hr>
+
+```mermaid
+erDiagram
+    "user_info:uid:{uid}"{
+        hash user_name
+        hash level
+        hash exp
+        hash money
+        hash max_score
+        hash acquired_cookie_id
+    }
+```  
+
 ### 출석부 테이블 ( Redis )
 <hr>   
 
