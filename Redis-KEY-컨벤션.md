@@ -9,3 +9,13 @@ erDiagram
         string attendance_date
     }
 ```   
+
+### 친구 테이블 ( Redis )
+<hr>
+
+```mermaid
+erDiagram
+    "friend_relationship:from_user_name"{
+        string to_user_name
+    }
+```  
