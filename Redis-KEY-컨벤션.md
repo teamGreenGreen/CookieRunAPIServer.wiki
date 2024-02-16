@@ -16,6 +16,6 @@ erDiagram
 ```mermaid
 erDiagram
     "friend_relationship:from_user_name"{
-        string to_user_name
+        set to_user_name
     }
 ```  
