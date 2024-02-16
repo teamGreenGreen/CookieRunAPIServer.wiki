@@ -10,7 +10,7 @@ erDiagram
     }
 ```   
 
-### 친구 테이블 ( Redis )
+### 친구 관계 테이블 ( Redis )
 <hr>
 
 ```mermaid
