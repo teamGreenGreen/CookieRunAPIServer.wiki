@@ -11,6 +11,7 @@ erDiagram
         hash level
         hash exp
         hash money
+        hash diamond
         hash max_score
         hash acquired_cookie_id
     }
