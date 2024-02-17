@@ -6,6 +6,7 @@ Redis Key 컨벤션입니다.
 ```mermaid
 erDiagram
     "user_info:uid:{uid}"{
+        hash session_id
         hash user_name
         hash level
         hash exp
