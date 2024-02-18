@@ -2,8 +2,8 @@
 ```mermaid
 erDiagram
     ACCOUNT{
-        bigint uid PK
-        varchar account_name
+        bigint user_id PK
+        varchar email
         varchar password
         varchar salt_value
         DATETIME CreatedAt
