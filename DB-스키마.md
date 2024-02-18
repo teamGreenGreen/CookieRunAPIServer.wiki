@@ -15,8 +15,8 @@ erDiagram
 ```sql
 CREATE TABLE ACCOUNT
 (
-    `user_id`                  BIGINT              AUTO_INCREMENT PRIMARY KEY,
-    `email`         VARCHAR(50),
+    `user_id`              BIGINT              AUTO_INCREMENT PRIMARY KEY,
+    `email`                ARCHAR(50),
     `password`             VARCHAR(100),
     `salt_value`           VARCHAR(100),
     `created_at`           DATETIME
