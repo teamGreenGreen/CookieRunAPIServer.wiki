@@ -29,14 +29,15 @@ CREATE TABLE ACCOUNT
  ```mermaid
 erDiagram
     USER_INFO {
-        bigint info_id PK
-        bigint uid
+        bigint uid PK
+        bigint user_info
         varchar user_name
         int level
         int exp
         int money
         int max_score
         bit(8) acquired_cookie_id
+        int diamond
     }
     FREIND_RELATIONSHIP {
         bigint relationship_id
@@ -62,6 +63,7 @@ CREATE TABLE USER_INFO
     `money`                INT,
     `max_score`            INT,
     `acquired_cookie_id`   BIT(8),
+    `diamond`              INT,
 )
 ```
 
@@ -71,7 +73,7 @@ CREATE TABLE USER_INFO
 CREATE TABLE FRIEND_RELATIONSHIP 
 (
     `relationship_id`      BIGINT              AUTO_INCREMENT PRIMARY KEY,
-    `from_user_name`       VARCHAR(27),
+    `from_user_name`       V ARCHAR(27),
     `to_user_name`         VARCHAR(27)
 )
 ```
