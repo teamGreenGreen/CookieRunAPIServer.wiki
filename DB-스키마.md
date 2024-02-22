@@ -60,6 +60,7 @@ CREATE TABLE USER_INFO
     `user_id`              BIGINT,
     `user_name`            VARCHAR(27),
     `level`                INT,
+    `exp`                  INT,
     `money`                INT,
     `max_score`            INT,
     `acquired_cookie_id`   INT,
