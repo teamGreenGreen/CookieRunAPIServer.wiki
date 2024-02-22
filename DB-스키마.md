@@ -62,7 +62,7 @@ CREATE TABLE USER_INFO
     `level`                INT,
     `money`                INT,
     `max_score`            INT,
-    `acquired_cookie_id`   BIT(8),
+    `acquired_cookie_id`   INT,
     `diamond`              INT,
 )
 ```
