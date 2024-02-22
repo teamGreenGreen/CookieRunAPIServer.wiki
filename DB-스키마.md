@@ -36,7 +36,7 @@ erDiagram
         int exp
         int money
         int max_score
-        bit(8) acquired_cookie_id
+        int acquired_cookie_id
         int diamond
     }
     FREIND_RELATIONSHIP {
