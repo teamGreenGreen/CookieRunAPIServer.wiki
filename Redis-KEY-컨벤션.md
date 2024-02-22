@@ -5,17 +5,12 @@ Redis Key 컨벤션입니다.
 
 ```mermaid
 erDiagram
-    "user_info:uid:{uid}"{
-        hash session_id
-        hash user_name
-        hash level
-        hash exp
-        hash money
-        hash diamond
-        hash max_score
-        hash acquired_cookie_id
+    "user_info:session_id:{session_id}"{
+        string UserInfo(JSON)
     }
 ```  
+기존에 Hash로 저장하였으나, String 자료구조로 수정됐다.   
+String으로 UserInfo 인스턴스 값을 저장하기 위해서 Json 형태로 저장한다.   
 
 ### 출석부 테이블 ( Redis )
 <hr>   
