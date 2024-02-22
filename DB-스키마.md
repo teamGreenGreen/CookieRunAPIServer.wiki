@@ -73,7 +73,7 @@ CREATE TABLE USER_INFO
 CREATE TABLE FRIEND_RELATIONSHIP 
 (
     `relationship_id`      BIGINT              AUTO_INCREMENT PRIMARY KEY,
-    `from_user_name`       V ARCHAR(27),
+    `from_user_name`       VARCHAR(27),
     `to_user_name`         VARCHAR(27)
 )
 ```
