@@ -56,8 +56,8 @@ erDiagram
 ```sql
 CREATE TABLE USER_INFO 
 (
-    `uid`              BIGINT              AUTO_INCREMENT PRIMARY KEY,
-    `user_id`                  BIGINT,
+    `uid`                  BIGINT              AUTO_INCREMENT PRIMARY KEY,
+    `user_id`              BIGINT,
     `user_name`            VARCHAR(27),
     `level`                INT,
     `money`                INT,
