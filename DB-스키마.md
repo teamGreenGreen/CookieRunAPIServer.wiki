@@ -30,7 +30,7 @@ CREATE TABLE ACCOUNT
 erDiagram
     USER_INFO {
         bigint uid PK
-        bigint user_info
+        bigint user_id
         varchar user_name
         int level
         int exp
