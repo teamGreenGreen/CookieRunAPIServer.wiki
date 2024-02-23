@@ -37,7 +37,7 @@ erDiagram
 
 ```mermaid
 erDiagram
-    "now_cookie_id:uid"{
+    "now_cookie_id:uid:{uid}"{
         string now_cookie_id
     }
 ```  
