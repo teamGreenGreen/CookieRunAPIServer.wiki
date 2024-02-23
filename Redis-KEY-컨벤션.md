@@ -31,3 +31,13 @@ erDiagram
         set to_user_name
     }
 ```  
+
+### 현재 착용 쿠키 테이블 ( Redis )
+<hr>
+
+```mermaid
+erDiagram
+    "now_cookie_id:uid"{
+        string now_cookie_id
+    }
+```  
