@@ -64,7 +64,7 @@ CREATE TABLE USER_INFO
     `money`                INT,
     `max_score`            INT,
     `acquired_cookie_id`   INT,
-    `diamond`              INT,
+    `diamond`              INT
 )
 ```
 
