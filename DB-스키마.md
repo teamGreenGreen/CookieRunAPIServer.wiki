@@ -100,3 +100,21 @@ CREATE TABLE FRIEND_REQUEST
     `to_user_name`         VARCHAR(27)
 )
 ```
+
+## MAILBOX 테이블
+유저의 메일함 정보를 가지고 있는 테이블
+
+```sql
+CREATE TABLE MAILBOX
+(
+    'mailbox_id'            INT AUTO_INCREMENT PRIMARY KEY,
+    'uid'                   BIGINT,
+    'sender'                VARCHAR,
+    'content'               TEXT,
+    'reward_type'           VARCHAR,
+    'count'                 INT,
+    'is_read'               TINYINT(1),
+    'expired_at'            DATETIME,
+    'created_at'            DATETIME
+)
+```
