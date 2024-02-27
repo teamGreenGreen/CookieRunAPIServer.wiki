@@ -107,7 +107,7 @@ CREATE TABLE FRIEND_REQUEST
 ```sql
 CREATE TABLE MAILBOX
 (
-    'mailbox_id'            INT AUTO_INCREMENT PRIMARY KEY,
+    'mailbox_id'            INT                 AUTO_INCREMENT PRIMARY KEY,
     'uid'                   BIGINT,
     'sender'                VARCHAR,
     'content'               TEXT,
@@ -116,5 +116,18 @@ CREATE TABLE MAILBOX
     'is_read'               TINYINT(1),
     'expired_at'            DATETIME,
     'created_at'            DATETIME
+)
+```
+
+## ATTENDANCE_INFO 테이블
+유저의 출석 정보를 가지고 있는 테이블   
+
+```sql
+CREATE TABLE `GameDB`.`ATTENDANCE_INFO`
+(
+  `attendance_id`            BIGINT              AUTO_INCREMENT PRIMARY KEY,
+  `uid`                      BIGINT              NOT NULL,
+  `attendance_count`         INT                 NOT NULL,
+  `attendance_date`          DATE                NOT NULL
 )
 ```
