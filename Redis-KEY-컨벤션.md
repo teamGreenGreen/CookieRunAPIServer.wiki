@@ -41,3 +41,13 @@ erDiagram
         string now_cookie_id
     }
 ```  
+
+### 랭킹 테이블 ( Redis )
+<hr>
+```mermaid
+erDiagram
+    "rank ( zset )" {
+        Member user_name
+        Score max_score
+    }
+```   
