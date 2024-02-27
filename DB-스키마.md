@@ -49,6 +49,17 @@ erDiagram
         varchar(27) from_user_name
         varchar(27) to_user_name
     }
+    MAILBOX {
+        int mailbox_id PK
+        bigint uid
+        varchar sender
+        text content
+        varchar reward_type
+        int count
+        tinyint(1) is_read
+        datetime expired_at
+        datetime created_at
+    }
 ```
 
 ## USER_INFO 테이블
