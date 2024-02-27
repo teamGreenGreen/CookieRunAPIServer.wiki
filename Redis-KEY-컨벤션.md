@@ -44,6 +44,7 @@ erDiagram
 
 ### 랭킹 테이블 ( Redis )
 <hr>
+
 ```mermaid
 erDiagram
     "rank ( zset )" {
