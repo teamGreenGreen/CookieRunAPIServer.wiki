@@ -60,6 +60,12 @@ erDiagram
         datetime expired_at
         datetime created_at
     }
+    ATTENDANCE_INFO {
+        bigint attendance_id PK
+        bigint uid
+        int attendance_count
+        date attendance_date
+    }
 ```
 
 ## USER_INFO 테이블
