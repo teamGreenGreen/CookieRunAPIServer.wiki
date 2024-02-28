@@ -3,7 +3,7 @@
 erDiagram
     ACCOUNT{
         bigint user_id PK
-        varchar email
+        varchar email UK
         varchar password
         varchar salt_value
         DATETIME CreatedAt
