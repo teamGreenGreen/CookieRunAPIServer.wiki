@@ -31,7 +31,7 @@ erDiagram
     USER_INFO {
         bigint uid PK
         bigint user_id
-        varchar user_name
+        varchar user_name UK
         int level
         int exp
         int money
@@ -75,7 +75,7 @@ CREATE TABLE USER_INFO
 (
     `uid`                  BIGINT              AUTO_INCREMENT PRIMARY KEY,
     `user_id`              BIGINT,
-    `user_name`            VARCHAR(27),
+    `user_name`            VARCHAR(27)         UNIQUE,
     `level`                INT,
     `exp`                  INT,
     `money`                INT,
